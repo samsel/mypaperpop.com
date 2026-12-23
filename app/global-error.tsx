@@ -2,7 +2,6 @@
 
 import { Mail, RefreshCw } from 'lucide-react';
 import { PaperpopWordmark } from '@/components/paper-studio';
-import { siteConfig } from '@/lib/site-config';
 
 export default function GlobalError({
   error,
@@ -42,7 +41,7 @@ export default function GlobalError({
                 Reload page
               </button>
               <a
-                href={`mailto:${siteConfig.contactEmail}?subject=MyPaperPop%20error%20${encodeURIComponent(errorRef)}`}
+                href={`mailto:goodcreatorllc@gmail.com?subject=MyPaperPop%20error%20${encodeURIComponent(errorRef)}`}
                 className="paper-hover inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-[1.5px] border-[var(--ink)] bg-transparent px-5 text-sm font-semibold"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
