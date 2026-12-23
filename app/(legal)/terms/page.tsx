@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
+import { siteConfig } from '@/lib/site-config';
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
-  description: 'Terms of Service for MyPaperPop by Good Creator LLC.',
+  description: 'Terms of Service for MyPaperPop.',
   alternates: {
     canonical: '/terms',
   },
@@ -12,10 +13,10 @@ export default function TermsOfServicePage() {
   return (
     <article className="prose prose-gray max-w-none">
       <h1>Terms of Service</h1>
-      <p className="text-sm text-gray-500">Effective Date: February 26, 2026</p>
+      <p className="text-sm text-gray-500">Effective Date: December 22, 2026</p>
       <p>
         These Terms of Service (&quot;Terms&quot;) govern your use of the MyPaperPop website and service operated
-        by Good Creator LLC (&quot;MyPaperPop,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) at{' '}
+        by {siteConfig.operatorName}, an individual based in {siteConfig.operatorLocation} (&quot;MyPaperPop,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) at{' '}
         <strong>mypaperpop.com</strong>. By accessing or using MyPaperPop, you agree to be bound by these Terms.
       </p>
 
@@ -89,7 +90,7 @@ export default function TermsOfServicePage() {
         </li>
         <li>
           <strong>Our platform</strong> — MyPaperPop, including its design, code, branding, and underlying technology,
-          is the intellectual property of Good Creator LLC. You may not copy, modify, distribute, or reverse-engineer
+          is the intellectual property of {siteConfig.operatorName}. You may not copy, modify, distribute, or reverse-engineer
           any part of the platform.
         </li>
       </ul>
@@ -111,7 +112,7 @@ export default function TermsOfServicePage() {
 
       <h2>8. Limitation of Liability</h2>
       <p>
-        To the fullest extent permitted by law, MyPaperPop and Good Creator LLC shall not be liable for any
+        To the fullest extent permitted by law, MyPaperPop and {siteConfig.operatorName} shall not be liable for any
         indirect, incidental, special, consequential, or punitive damages arising from your use of or inability
         to use the service.
       </p>
@@ -137,7 +138,7 @@ export default function TermsOfServicePage() {
 
       <h2>10. Indemnification</h2>
       <p>
-        You agree to indemnify and hold harmless Good Creator LLC, its officers, and employees from any claims,
+        You agree to indemnify and hold harmless {siteConfig.operatorName} (operating as MyPaperPop) from any claims,
         damages, losses, or expenses (including reasonable attorney&apos;s fees) arising from your use of the
         service or violation of these Terms. This section does not apply to the extent prohibited by applicable law.
       </p>
@@ -145,7 +146,7 @@ export default function TermsOfServicePage() {
       <h2>11. Dispute Resolution</h2>
       <p>
         <strong>Informal Resolution First:</strong> Before filing any formal claim, you agree to contact us at{' '}
-        <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a> and attempt to resolve the dispute
+        <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> and attempt to resolve the dispute
         informally for at least 30 days.
       </p>
       <p>
@@ -196,7 +197,7 @@ export default function TermsOfServicePage() {
       <h2>16. Entire Agreement</h2>
       <p>
         These Terms, together with our <a href="/privacy">Privacy Policy</a>, constitute the entire agreement
-        between you and Good Creator LLC regarding the use of MyPaperPop and supersede all prior agreements,
+        between you and {siteConfig.operatorName} regarding the use of MyPaperPop and supersede all prior agreements,
         understandings, and communications, whether written or oral.
       </p>
 
@@ -211,9 +212,9 @@ export default function TermsOfServicePage() {
       <h2>18. Contact Us</h2>
       <p>If you have questions about these Terms, contact us at:</p>
       <ul>
-        <li><strong>Email:</strong> <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a></li>
-        <li><strong>Company:</strong> Good Creator LLC</li>
-        <li><strong>Address:</strong> 1401 21st ST #15039, Sacramento, CA 95811, USA</li>
+        <li><strong>Email:</strong> <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a></li>
+        <li><strong>Operator:</strong> {siteConfig.operatorName}</li>
+        <li><strong>Location:</strong> {siteConfig.operatorLocation}</li>
       </ul>
     </article>
   );

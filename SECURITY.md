@@ -4,7 +4,7 @@ Please do not open public issues for vulnerabilities.
 
 Report suspected security issues by emailing:
 
-goodcreatorllc@gmail.com
+sjasel@gmail.com
 
 Include a clear description, affected files or endpoints, reproduction steps, and potential impact. Please do not include secrets or private user data in the report.
 
