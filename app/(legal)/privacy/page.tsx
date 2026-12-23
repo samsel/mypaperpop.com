@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
+import { siteConfig } from '@/lib/site-config';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy for MyPaperPop by Good Creator LLC.',
+  description: 'Privacy Policy for MyPaperPop.',
   alternates: {
     canonical: '/privacy',
   },
@@ -12,15 +13,16 @@ export default function PrivacyPolicyPage() {
   return (
     <article className="prose prose-gray max-w-none">
       <h1>Privacy Policy</h1>
-      <p className="text-sm text-gray-500">Effective Date: February 26, 2026</p>
+      <p className="text-sm text-gray-500">Effective Date: December 22, 2026</p>
       <p>
-        Good Creator LLC (&quot;MyPaperPop,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) operates the MyPaperPop
+        MyPaperPop is operated by {siteConfig.operatorName}, based in {siteConfig.operatorLocation}
+        (&quot;MyPaperPop,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). We operate the MyPaperPop
         website and service at <strong>mypaperpop.com</strong>. This Privacy Policy explains how we collect, use, share,
         and protect your personal information when you use our service.
       </p>
       <p>
-        <strong>Data Controller:</strong> Good Creator LLC, 1401 21st ST #15039, Sacramento, CA 95811, USA.
-        Email: <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a>
+        <strong>Data Controller:</strong> {siteConfig.operatorName}, {siteConfig.operatorLocation}.
+        Email: <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>
       </p>
       <p>
         By using MyPaperPop, you agree to the collection and use of information in accordance with this policy. If you
@@ -312,7 +314,7 @@ export default function PrivacyPolicyPage() {
       </p>
       <p>
         <strong>How to Exercise Your Rights:</strong> Email us at{' '}
-        <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a> with the subject line &quot;CCPA Request.&quot;
+        <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> with the subject line &quot;CCPA Request.&quot;
         We will verify your identity by matching the email address on your request with the email address associated
         with your account. You may also designate an authorized agent to submit a request on your behalf by providing
         written authorization.
@@ -333,7 +335,7 @@ export default function PrivacyPolicyPage() {
       </ul>
       <p>
         To exercise these rights, email us at{' '}
-        <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a> with the subject line &quot;GDPR Request.&quot;
+        <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> with the subject line &quot;GDPR Request.&quot;
         We will respond within 30 days.
       </p>
 
@@ -348,7 +350,7 @@ export default function PrivacyPolicyPage() {
       <p>
         Your personal data is transferred to and stored in the United States. By using our service, you consent to this transfer.
         To exercise your rights, email us at{' '}
-        <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a> with the subject line &quot;PIPEDA Request.&quot;
+        <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> with the subject line &quot;PIPEDA Request.&quot;
       </p>
 
       <h3>8e. India (Digital Personal Data Protection Act, 2023)</h3>
@@ -360,12 +362,12 @@ export default function PrivacyPolicyPage() {
         <li><strong>Right to Nominate</strong> — You may nominate another person to exercise your rights in the event of your death or incapacity.</li>
       </ul>
       <p>
-        <strong>Data Fiduciary:</strong> Good Creator LLC, 1401 21st ST #15039, Sacramento, CA 95811, USA.
+        <strong>Data Fiduciary:</strong> {siteConfig.operatorName}, {siteConfig.operatorLocation}.
       </p>
       <p>
         Your personal data is transferred to and processed in the United States. By using our service, you consent to this
         cross-border transfer of your data. To exercise your rights or file a grievance, email us at{' '}
-        <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a> with the subject line &quot;DPDPA Request.&quot;
+        <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> with the subject line &quot;DPDPA Request.&quot;
       </p>
 
       <h2>9. Children&apos;s Privacy</h2>
@@ -377,7 +379,7 @@ export default function PrivacyPolicyPage() {
       <p>
         We do not knowingly collect personal information from children under the applicable minimum age in their
         jurisdiction. If you believe a child has provided us with personal information, please contact us at{' '}
-        <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a> and we will promptly delete that
+        <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> and we will promptly delete that
         information.
       </p>
 
@@ -416,9 +418,9 @@ export default function PrivacyPolicyPage() {
       <h2>13. Contact Us</h2>
       <p>If you have questions about this Privacy Policy or wish to exercise your privacy rights, contact us at:</p>
       <ul>
-        <li><strong>Email:</strong> <a href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a></li>
-        <li><strong>Company:</strong> Good Creator LLC</li>
-        <li><strong>Address:</strong> 1401 21st ST #15039, Sacramento, CA 95811, USA</li>
+        <li><strong>Email:</strong> <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a></li>
+        <li><strong>Operator:</strong> {siteConfig.operatorName}</li>
+        <li><strong>Location:</strong> {siteConfig.operatorLocation}</li>
       </ul>
     </article>
   );

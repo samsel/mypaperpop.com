@@ -328,7 +328,7 @@ export function AppSidebar({ className, closeMobile, activeConversationId, onCon
                         {user?.email && <p className="truncate text-xs text-[var(--ink)]/55">{user.email}</p>}
                     </div>
                 </Link>
-                <p className="pt-1 text-center text-[10px] text-[var(--ink)]/45">&copy; 2026 Good Creator LLC</p>
+                <p className="pt-1 text-center text-[10px] text-[var(--ink)]/45">&copy; mypaperpop {new Date().getFullYear()}</p>
                 <div className="flex flex-wrap justify-center gap-x-3 gap-y-0.5">
                     <Link href="/privacy" className="text-[10px] text-[var(--ink)]/45 transition-colors hover:text-[var(--ink)]">Privacy</Link>
                     <Link href="/terms" className="text-[10px] text-[var(--ink)]/45 transition-colors hover:text-[var(--ink)]">Terms</Link>

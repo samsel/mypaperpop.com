@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { JsonLd } from '@/components/seo/json-ld';
 import { StickerBurst } from '@/components/paper-studio';
+import { siteConfig } from '@/lib/site-config';
 
 export const metadata: Metadata = {
   title: 'FAQ — MyPaperPop',
@@ -65,7 +66,7 @@ export default function FaqPage() {
           Common questions,<br />quick answers.
         </h1>
         <p className="mx-auto mt-5 max-w-xl text-base leading-7 text-[var(--ink)]/72">
-          Can&apos;t find what you need? Email <a className="font-semibold underline" href="mailto:goodcreatorllc@gmail.com">goodcreatorllc@gmail.com</a>. A real human reads every message.
+          Can&apos;t find what you need? Email <a className="font-semibold underline" href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>. A real human reads every message.
         </p>
       </section>
 
@@ -97,9 +98,9 @@ export default function FaqPage() {
         <StickerBurst size={56} fill="var(--yellow)" />
         <div className="flex-1">
           <h2 className="font-display text-3xl leading-none" style={{ color: '#fff' }}>Still stuck?</h2>
-          <p className="mt-2 text-sm leading-6 text-white/85">Email goodcreatorllc@gmail.com. We reply within a business day, usually faster.</p>
+          <p className="mt-2 text-sm leading-6 text-white/85">Email {siteConfig.contactEmail}. We reply within a business day, usually faster.</p>
         </div>
-        <a className="paper-hover rounded-full bg-white px-5 py-2 text-sm font-semibold text-[var(--ink)]" href="mailto:goodcreatorllc@gmail.com">
+        <a className="paper-hover rounded-full bg-white px-5 py-2 text-sm font-semibold text-[var(--ink)]" href={`mailto:${siteConfig.contactEmail}`}>
           Email us
         </a>
       </section>

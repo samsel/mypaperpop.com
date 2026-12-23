@@ -15,4 +15,8 @@ export const siteConfig = {
   tagline: 'Coloring pages for any wish',
   themeColor: '#ed6a3e',
   backgroundColor: '#f5efe3',
+  // Operator details come from env so the public repo carries no personal info.
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'support@example.com',
+  operatorName: process.env.NEXT_PUBLIC_OPERATOR_NAME || 'the MyPaperPop operator',
+  operatorLocation: process.env.NEXT_PUBLIC_OPERATOR_LOCATION || 'United States',
 } as const;

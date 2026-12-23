@@ -29,6 +29,9 @@ export const env = createEnv({
   client: {
     NEXT_PUBLIC_POSTHOG_KEY: z.string().optional(),
     NEXT_PUBLIC_POSTHOG_HOST: z.string().optional(),
+    NEXT_PUBLIC_CONTACT_EMAIL: z.string().email().optional(),
+    NEXT_PUBLIC_OPERATOR_NAME: z.string().optional(),
+    NEXT_PUBLIC_OPERATOR_LOCATION: z.string().optional(),
   },
   runtimeEnv: {
     POSTGRES_URL: process.env.POSTGRES_URL,
@@ -55,6 +58,9 @@ export const env = createEnv({
     TEST_AUTH_SECRET: process.env.TEST_AUTH_SECRET,
     NEXT_PUBLIC_POSTHOG_KEY: process.env.NEXT_PUBLIC_POSTHOG_KEY,
     NEXT_PUBLIC_POSTHOG_HOST: process.env.NEXT_PUBLIC_POSTHOG_HOST,
+    NEXT_PUBLIC_CONTACT_EMAIL: process.env.NEXT_PUBLIC_CONTACT_EMAIL,
+    NEXT_PUBLIC_OPERATOR_NAME: process.env.NEXT_PUBLIC_OPERATOR_NAME,
+    NEXT_PUBLIC_OPERATOR_LOCATION: process.env.NEXT_PUBLIC_OPERATOR_LOCATION,
   },
   skipValidation:
     process.env.NEXT_PHASE === 'phase-production-build' ||
