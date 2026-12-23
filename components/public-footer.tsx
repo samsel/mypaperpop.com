@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { CookieSettingsButton } from '@/components/cookie-consent-banner';
 import { PaperpopWordmark } from '@/components/paper-studio';
+import { siteConfig } from '@/lib/site-config';
 
 export function PublicFooter() {
   return (
@@ -16,7 +17,7 @@ export function PublicFooter() {
           <Link href="/coloring-pages/unicorn">unicorns</Link>
           <Link href="/coloring-pages/animals">animals</Link>
           <Link href="/coloring-pages/teacher-worksheets">teachers</Link>
-          <a href="mailto:goodcreatorllc@gmail.com">contact</a>
+          <a href={`mailto:${siteConfig.contactEmail}`}>contact</a>
           <CookieSettingsButton className="cursor-pointer" />
         </div>
       </div>

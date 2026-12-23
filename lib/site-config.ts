@@ -15,4 +15,7 @@ export const siteConfig = {
   tagline: 'Coloring pages for any wish',
   themeColor: '#ed6a3e',
   backgroundColor: '#f5efe3',
+  contactEmail: 'sjasel@gmail.com',
+  operatorName: 'Sam Selvanathan',
+  operatorLocation: 'California, USA',
 } as const;
